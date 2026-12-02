@@ -1,27 +1,10 @@
-# simple-calculator (시작점)
+# Simple Calculator
 
-이 폴더는 **거의 비어 있습니다**. 핸드아웃을 따라가면서 한 단계씩 채워가게 됩니다.
+정적 웹 계산기를 만들고 GitHub Actions로 빌드·테스트를 자동화하는 실습용 초기 저장소입니다.
 
-## 폴더에 들어있는 것
+## 현재 구성
 
-- `README.md` (이 파일) — 시작 안내
-- `.gitignore` — Git에서 무시할 파일 목록 (`node_modules/`, `coverage/` 등)
+- [package.json](package.json) — `src/`를 포트 8080으로 제공하는 `npm start` 명령을 정의합니다.
+- [.gitignore](.gitignore) — 의존성과 테스트 산출물 등 커밋에서 제외할 항목을 정의합니다.
 
-이게 전부입니다. 이 안에서 직접:
-
-1. `npm init`으로 `package.json`을 만들고
-2. `src/`에 HTML/CSS/JS를 작성하고
-3. `tests/`에 테스트를 작성하고
-4. `.github/workflows/`에 CI/CD 워크플로우를 작성하고
-5. `Dockerfile`을 작성합니다.
-
-## 시작하기
-
-핸드아웃의 **STEP 0**부터 따라가세요.
-
-```bash
-node --version    # v20 이상이어야 합니다
-git --version     # 설치되어 있어야 합니다
-```
-
-위 두 명령이 정상 출력되면 준비 완료입니다.
+계산기 화면 소스와 테스트, CI 워크플로는 실습에서 추가하는 단계입니다. `src/`에 HTML, CSS, JavaScript를 추가한 뒤 `npm start`를 실행하면 [localhost:8080](http://localhost:8080)에서 확인할 수 있습니다.
